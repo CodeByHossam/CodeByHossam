@@ -15,14 +15,13 @@ Currently open to **remote opportunities** and **freelance projects**.
 
 ### 🧩 Tech Stack
 
-Frontend: ⚛️ React • 🌀 Redux Toolkit • 🎨 TailwindCSS • 📜 JavaScript • 🧊 Three.js
+**Frontend:** ⚛️ React • ▲ Next.js • 🌀 Redux Toolkit • 🎨 TailwindCSS • 📜 JavaScript • 
 
-Backend & Database: 🟩 Node.js • 🚀 Express.js • 🍃 MongoDB • 🔐 JWT • ☁️ Cloudinary • ☁️ AWS
+**Backend & Database:** 🟩 Node.js • 🚀 Express.js • 🍃 MongoDB • 🔐 JWT • ☁️ Cloudinary • ☁️ AWS
 
-Payment: 💳 Payment Gateways (Stripe / PayPal)
+**Payment:** 💳 Payment Gateways (Stripe / PayPal)
 
-Tools & Deployment: 🔧 Git • 🐙 GitHub • 🚢 Render • 🖥️ VPS Hosting
-
+**Tools & Deployment:** 🔧 Git • 🐙 GitHub • 🚢 Render • 🖥️ VPS Hosting
 
 ---
 
